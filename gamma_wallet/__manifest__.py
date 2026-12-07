@@ -1,8 +1,8 @@
 {
-    'name': 'Gamma Wallet',
-    'version': '18.0.1.1.0',
+    'name': 'Gamma Wallet – Loyalty Rewards and Store Credits',
+    'version': '18.0.1.1.1',
     'category': 'Website/eCommerce',
-    'summary': 'Rewards for paid orders and store credits at checkout, with the Gamma Wallet app.',
+    'summary': 'Loyalty rewards for paid orders and store credits at checkout, with the Gamma Wallet app.',
     'author': 'Gamma Wallet',
     'website': 'https://www.gamma-wallet.com/en',
     'support': 'developer@gamma-wallet.com',
